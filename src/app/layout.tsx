@@ -32,30 +32,33 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://sandesh-tapase.vercel.app"
   ),
-  title: "Systems Engineer — Banking IT & Production Support Specialist",
+  title: "Sandesh Tapase — Software Engineer & AI Agent Developer",
   description:
-    "Confidential portfolio showcasing 5+ years of MNC experience in Finacle core banking deployments, L1/L2 production support, release governance, and AI-assisted IT operations.",
+    "5+ years building high-scale software, autonomous AI agent workflows, and full-stack platforms across Banking, Logistics, E-Commerce, and Startups.",
   keywords: [
-    "Systems Engineer",
-    "Banking IT Support",
-    "Finacle Deployment",
-    "L1 L2 Production Support",
-    "Incident Management",
-    "Change Management",
-    "Remote IT Operations",
+    "Sandesh Tapase",
+    "Software Engineer",
+    "AI Agent Developer",
+    "Full-Stack Developer",
+    "Next.js",
+    "LLM Engineering",
+    "Banking Software",
+    "Logistics Tech",
+    "E-Commerce Developer",
+    "Startup Engineer",
   ],
   openGraph: {
-    title: "Systems Engineer — Banking IT & Production Support",
+    title: "Sandesh Tapase — Software Engineer & AI Agent Developer",
     description:
-      "5+ years across Tier-1 MNC environments delivering core banking deployments, SLA-driven production support, and zero-defect releases.",
+      "5+ years engineering production software, autonomous AI agents, and scalable platforms across Banking, Logistics, E-Commerce, and Startups.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Systems Engineer — Banking IT & Production Support",
+    title: "Sandesh Tapase — Software Engineer & AI Agent Developer",
     description:
-      "5+ years across Tier-1 MNC environments delivering core banking deployments and SLA-driven production support.",
+      "5+ years engineering production software and autonomous AI agents across Banking, Logistics, E-Commerce, and Startups.",
   },
   robots: {
     index: true,

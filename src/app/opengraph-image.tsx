@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Systems Engineer — Banking IT & Production Support Portfolio";
+export const alt = "Sandesh Tapase — Software Engineer & AI Agent Developer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -42,7 +42,7 @@ export default function OpenGraphImage() {
                 color: "#34D399",
               }}
             >
-              SE
+              ST
             </div>
             <span
               style={{
@@ -51,7 +51,7 @@ export default function OpenGraphImage() {
                 color: "#A1A1AA",
               }}
             >
-              CORE SYSTEMS PORTFOLIO
+              SANDESH TAPASE
             </span>
           </div>
           <span
@@ -63,23 +63,23 @@ export default function OpenGraphImage() {
               padding: "8px 18px",
             }}
           >
-            5+ Years MNC Experience
+            5+ Years · Software & AI
           </span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
           <div
             style={{
-              fontSize: "68px",
+              fontSize: "66px",
               fontWeight: 600,
               lineHeight: 1.05,
               letterSpacing: "-0.04em",
             }}
           >
-            Keeping mission-critical banking systems calm under pressure.
+            Engineering high-scale software & AI agents that actually ship.
           </div>
           <div style={{ fontSize: "24px", color: "#A1A1AA" }}>
-            Finacle Core Banking Deployment · L1/L2 Production Support · Release Governance
+            Banking · Logistics · E-Commerce · Autonomous AI & Startups
           </div>
         </div>
 
@@ -93,8 +93,8 @@ export default function OpenGraphImage() {
             paddingTop: "24px",
           }}
         >
-          <span>Confidential Profile</span>
-          <span>Remote · Contract · Full-Time</span>
+          <span>sandesh-tapase.vercel.app</span>
+          <span>Available · Remote & Startups</span>
         </div>
       </div>
     ),

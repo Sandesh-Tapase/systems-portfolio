@@ -22,11 +22,11 @@ export function ContactSection() {
 
   const composedMessage = (() => {
     const greeting = visitorName.trim()
-      ? `Hi! I'm ${visitorName.trim()}.`
-      : "Hi!";
+      ? `Hi Sandesh! I'm ${visitorName.trim()}.`
+      : "Hi Sandesh!";
     const body = message.trim()
       ? message.trim()
-      : "I reviewed your portfolio and would love to discuss how we can work together.";
+      : "I reviewed your portfolio and would love to discuss a software / AI agent project or opportunity.";
     return `${greeting}\nTopic: ${topic}\n\n${body}`;
   })();
 
@@ -36,9 +36,9 @@ export function ContactSection() {
     window.open(url, "_blank", "noopener,noreferrer");
   };
 
-  const handleCopyEmail = async () => {
+  const handleCopyPhone = async () => {
     try {
-      await navigator.clipboard.writeText(contact.email);
+      await navigator.clipboard.writeText(contact.displayPhone);
       setCopied(true);
       setTimeout(() => setCopied(false), 2200);
     } catch {
@@ -54,9 +54,9 @@ export function ContactSection() {
           <Reveal className="lg:col-span-5">
             <SectionHeader
               eyebrow="Direct Connect"
-              title="Start a chat on"
+              title="Let's build on"
               accent="WhatsApp."
-              description="Skip slow contact forms and inbox clutter. Compose a quick note and it opens straight in WhatsApp — ready to send."
+              description="Have a startup idea, AI agent workflow, or senior engineering role in mind? Send a message directly on WhatsApp for the fastest reply."
             />
 
             <div className="space-y-4">
@@ -72,45 +72,43 @@ export function ContactSection() {
                   </span>
                   <div>
                     <p className="text-sm font-medium text-ink">
-                      Open Direct WhatsApp
+                      Chat Directly on WhatsApp
                     </p>
                     <p className="mt-0.5 text-xs text-inkMuted">
-                      Instant mobile & web handoff
+                      {contact.displayPhone} · Instant handoff
                     </p>
                   </div>
                 </div>
                 <ArrowUpRight className="h-4 w-4 text-accent transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
 
-              {contact.showEmailPublicly && (
-                <button
-                  type="button"
-                  onClick={handleCopyEmail}
-                  className="flex w-full items-center justify-between rounded-2xl border border-white/[0.08] bg-white/[0.02] p-5 text-left transition-all hover:border-white/[0.16] hover:bg-white/[0.04]"
-                >
-                  <div>
-                    <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-inkSubtle">
-                      Alternative · Email
-                    </p>
-                    <p className="mt-1 text-sm font-medium text-ink">
-                      {contact.email}
-                    </p>
-                  </div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.1] bg-white/[0.03] px-3 py-1.5 text-xs text-inkMuted">
-                    {copied ? (
-                      <>
-                        <Check className="h-3.5 w-3.5 text-accent" />
-                        <span className="text-accent">Copied</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="h-3.5 w-3.5" />
-                        <span>Copy</span>
-                      </>
-                    )}
-                  </span>
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={handleCopyPhone}
+                className="flex w-full items-center justify-between rounded-2xl border border-white/[0.08] bg-white/[0.02] p-5 text-left transition-all hover:border-white/[0.16] hover:bg-white/[0.04]"
+              >
+                <div>
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-inkSubtle">
+                    Direct Mobile / WhatsApp
+                  </p>
+                  <p className="mt-1 text-sm font-medium text-ink">
+                    {contact.displayPhone}
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.1] bg-white/[0.03] px-3 py-1.5 text-xs text-inkMuted">
+                  {copied ? (
+                    <>
+                      <Check className="h-3.5 w-3.5 text-accent" />
+                      <span className="text-accent">Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" />
+                      <span>Copy</span>
+                    </>
+                  )}
+                </span>
+              </button>
 
               <div className="flex flex-col gap-2.5 pt-2 text-xs text-inkSubtle">
                 <span className="inline-flex items-center gap-2">
@@ -119,7 +117,7 @@ export function ContactSection() {
                 </span>
                 <span className="inline-flex items-center gap-2">
                   <ShieldCheck className="h-3.5 w-3.5 text-accent/80" aria-hidden="true" />
-                  Privacy-first portfolio · Zero resume PDFs hosted publicly
+                  Direct founder-to-builder conversation · Zero middlemen
                 </span>
               </div>
             </div>
@@ -231,7 +229,7 @@ export function ContactSection() {
             </span>
           </div>
           <p className="font-mono text-[11px]">
-            Confidential Demo Edition · Ready for Vercel
+            © 2026 {identity.displayName} · Banking · Logistics · E-Commerce · AI
           </p>
         </footer>
       </div>

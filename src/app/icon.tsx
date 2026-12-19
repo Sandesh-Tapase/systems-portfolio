@@ -21,7 +21,7 @@ export default function Icon() {
           fontWeight: 700,
         }}
       >
-        SE
+        ST
       </div>
     ),
     { ...size }

@@ -14,9 +14,9 @@ export function ExperienceSection() {
         <Reveal>
           <SectionHeader
             eyebrow="Experience & Background"
-            title="Five-plus years in"
-            accent="enterprise scale."
-            description="Employer and client names are intentionally omitted for privacy. Focus remains on verified capabilities, operational discipline, and delivery standards."
+            title="Five-plus years across"
+            accent="enterprise & startups."
+            description="Employer and client names stay confidential. The focus stays on systems shipped, domains mastered, and measurable engineering leverage."
           />
         </Reveal>
 
@@ -34,7 +34,7 @@ export function ExperienceSection() {
                   </span>
                   <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-inkSubtle">
                     <Lock className="h-3 w-3" aria-hidden="true" />
-                    Confidential MNCs
+                    Confidential Clients
                   </span>
                 </div>
 
@@ -125,11 +125,11 @@ export function ExperienceSection() {
               <div className="flex items-center gap-2.5">
                 <Sparkles className="h-4 w-4 text-accent" aria-hidden="true" />
                 <h3 className="text-base font-medium text-ink">
-                  Certifications & Continuous Learning Roadmap
+                  Cloud, AI & Engineering Tracks
                 </h3>
               </div>
               <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-inkSubtle">
-                Cloud · Service Mgmt
+                AI Agents · Cloud Scale
               </span>
             </div>
 
@@ -142,7 +142,7 @@ export function ExperienceSection() {
                   <div className="flex items-center justify-between gap-2">
                     <span
                       className={`rounded-full px-2.5 py-0.5 font-mono text-[10px] ${
-                        cert.status === "In Progress"
+                        cert.status === "In Progress" || cert.status === "Active"
                           ? "border border-accent/35 bg-accent/10 text-accent"
                           : "border border-white/[0.1] bg-white/[0.03] text-inkSubtle"
                       }`}

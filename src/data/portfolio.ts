@@ -2,7 +2,7 @@ export type CaseStudy = {
   id: string;
   index: string;
   title: string;
-  category: "Deployment" | "Production Support" | "Release Governance" | "AI & Automation";
+  category: "AI Agents" | "Banking" | "Logistics" | "E-Commerce";
   domain: string;
   year: string;
   summary: string;
@@ -30,220 +30,207 @@ export type ExperienceItem = {
 };
 
 export const PORTFOLIO_CONFIG = {
-  /**
-   * ──────────────────────────────────────────────────────────
-   * PRIVACY & DEMO CONFIGURATION
-   * This entire portfolio is intentionally anonymized.
-   * No real name, company names, client names, email, or phone
-   * number are hardcoded. Update these fields whenever you are
-   * ready to publish live.
-   * ──────────────────────────────────────────────────────────
-   */
   identity: {
-    brandMark: "SE",
-    brandLabel: "CORE SYSTEMS",
-    displayName: "Systems Engineer",
-    roleTitle: "Banking IT Infrastructure & Production Support Specialist",
-    availabilityLabel: "Available for Remote · Contract · Full-Time",
+    brandMark: "ST",
+    brandLabel: "SANDESH TAPASE",
+    displayName: "Sandesh Tapase",
+    roleTitle: "Software Engineer & AI Agent Developer",
+    availabilityLabel: "Available · AI Agents · Startups · Remote",
     isAvailable: true,
-    location: "India · Remote Worldwide",
-    headlineStart: "Keeping mission-critical",
-    headlineAccent: "banking systems",
-    headlineEnd: "calm under pressure.",
+    location: "India · Building Worldwide",
+    headlineStart: "Engineering high-scale",
+    headlineAccent: "software & AI agents",
+    headlineEnd: "that actually ship.",
     subheadline:
-      "5+ years across Tier-1 MNC environments delivering Finacle core banking deployments, SLA-driven L1/L2 production support, zero-defect releases, and AI-assisted IT operations.",
-    /**
-     * Drop your photo into `public/profile.jpg` and set this to `"/profile.jpg"`.
-     * Leave as `null` to display the minimalist confidential monogram visual.
-     */
-    profileImage: null as string | null,
-    profileImageAlt: "Editorial portrait of Systems Engineer",
+      "5+ years building production software, autonomous AI agent workflows, and scalable full-stack platforms across Banking, Logistics, E-Commerce, and high-growth Startups.",
+    profileImage: "/profile.jpg" as string | null,
+    profileImageAlt: "Sandesh Tapase — Software Engineer & AI Agent Developer",
   },
 
   contact: {
-    /**
-     * Replace with your real WhatsApp number including country code (digits only, no + or spaces).
-     * Example for India: "919876543210"
-     */
-    whatsappNumber: "910000000000",
-    isDemoNumber: true,
+    whatsappNumber: "919834612922",
+    displayPhone: "+91 98346 12922",
+    isDemoNumber: false,
     defaultWhatsAppMessage:
-      "Hi! I reviewed your portfolio and would like to connect regarding a remote / enterprise IT opportunity.",
-    /** Replace with your public contact email when ready to publish live. */
-    email: "contact@example.com",
-    showEmailPublicly: true,
-    responseTime: "Typically replies within 2–4 hours",
+      "Hi Sandesh! I came across your portfolio and would love to discuss a software / AI agent project or opportunity.",
+    responseTime: "Direct WhatsApp · Usually replies within a few hours",
     engagementTypes: [
-      "Full-Time Role",
-      "Contract / Consulting",
-      "Remote Production Support",
-      "Quick Introduction",
+      "AI Agent / Automation Build",
+      "Full-Stack Product / Startup MVP",
+      "Senior Software Role",
+      "Architecture Consultation",
     ],
   },
 
   metrics: [
-    { value: "5+", label: "Years MNC Experience", detail: "Enterprise & banking IT" },
-    { value: "99.9%", label: "Uptime Mindset", detail: "Proactive monitoring & triage" },
-    { value: "L1 / L2", label: "Production Support", detail: "End-to-end SLA governance" },
-    { value: "0", label: "Unplanned Rollbacks", detail: "Structured release readiness" },
+    { value: "5+", label: "Years Experience", detail: "Enterprise & startup scale" },
+    { value: "4", label: "Core Verticals", detail: "Banking · Logistics · E-Comm · AI" },
+    { value: "AI", label: "Agent Systems", detail: "Tool-calling, RAG & orchestration" },
+    { value: "99.9%", label: "Production Rigor", detail: "Resilient, zero-defect releases" },
   ],
 
   caseStudies: [
     {
-      id: "core-banking-deployment",
+      id: "multi-agent-orchestration",
       index: "01",
-      title: "Finacle Core Banking Deployment & Patch Modernization",
-      category: "Deployment",
-      domain: "Tier-1 Banking Enterprise (Confidential)",
-      year: "Enterprise Program",
+      title: "Autonomous Multi-Agent Workflow & RAG Engine",
+      category: "AI Agents",
+      domain: "AI Products & Automation Startups",
+      year: "Agentic Systems",
       summary:
-        "Orchestrated multi-module Finacle deployments, critical patches, and version upgrades across UAT and high-availability production environments.",
+        "Architected tool-calling AI agent pipelines that plan multi-step tasks, retrieve verified domain context via RAG, execute real API actions, and ship with human-in-the-loop guardrails.",
+      metrics: [
+        { label: "Architecture", value: "Multi-Agent" },
+        { label: "Reliability", value: "Eval-Driven" },
+        { label: "Execution", value: "Tool-Calling" },
+      ],
+      problem:
+        "Most LLM prototypes stall in production due to hallucinations, brittle prompt chains, missing observability, and zero control over external API side effects.",
+      approach: [
+        "Designed stateful agent graphs with deterministic routing, structured JSON schemas, and automatic retry boundaries.",
+        "Built hybrid RAG retrieval pipelines combining semantic vector search with metadata filtering for grounded answers.",
+        "Integrated secure tool-calling connectors for CRM, Slack/WhatsApp, database queries, and webhook automations.",
+        "Added regression evals, latency tracing, and approval checkpoints before executing high-impact mutations.",
+      ],
+      outcome:
+        "Transformed repetitive multi-hour manual workflows into reliable, auditable AI-powered execution pipelines ready for real customer traffic.",
+      stack: ["TypeScript", "Next.js", "OpenAI / Anthropic / Gemini", "RAG & Vector DB", "MCP & Tool Calling"],
+    },
+    {
+      id: "core-banking-platform",
+      index: "02",
+      title: "Enterprise Core Banking Release & Automation Architecture",
+      category: "Banking",
+      domain: "Tier-1 Banking Enterprise (Confidential)",
+      year: "FinTech Scale",
+      summary:
+        "Delivered resilient release automation, multi-module core banking deployments, and high-availability system engineering across regulated financial environments.",
       metrics: [
         { label: "Rollout Quality", value: "Zero-Defect" },
         { label: "Environments", value: "UAT + Prod" },
-        { label: "Delivery", value: "Runbook-Led" },
-      ],
-      problem:
-        "Core banking modules require strict change windows where even minor configuration drift or missed dependencies can disrupt live financial operations and customer transactions.",
-      approach: [
-        "Built pre-deployment validation checklists and environment parity audits between UAT and Production.",
-        "Coordinated tightly across development, infrastructure, database, and QA teams during scheduled release windows.",
-        "Authored deterministic rollback plans and step-by-step deployment runbooks to eliminate ambiguity during high-pressure cutovers.",
-        "Performed structured post-deployment sanity checks and log verification before handing environments back to operations.",
-      ],
-      outcome:
-        "Delivered seamless multi-module rollouts and version upgrades with minimal downtime, high stakeholder confidence, and repeatable SOPs adopted for subsequent release cycles.",
-      stack: ["Finacle Core Banking", "UNIX / Linux", "Release Management", "Rollback Planning", "Runbooks & SOPs"],
-    },
-    {
-      id: "sla-incident-command",
-      index: "02",
-      title: "SLA-Driven L1/L2 Production Support & Incident Lifecycle",
-      category: "Production Support",
-      domain: "24×7 Mission-Critical Operations",
-      year: "Ongoing Practice",
-      summary:
-        "Owned end-to-end incident management — from rapid alert triage and root-cause log analysis to stakeholder communication and preventive closure.",
-      metrics: [
-        { label: "Support Tier", value: "L1 / L2" },
-        { label: "SLA Focus", value: "Strict Compliance" },
-        { label: "Comms", value: "Client-Facing" },
-      ],
-      problem:
-        "High-volume enterprise environments generate cascading alerts and complex ticket queues where slow triage or unclear communication quickly risks SLA breaches.",
-      approach: [
-        "Triaged production tickets rapidly using log correlation, system health checks, and structured severity classification.",
-        "Executed clear escalation paths across cross-functional engineering squads when incidents required deeper L3 investigation.",
-        "Led client status calls and executive updates with realistic ETAs, impact summaries, and crisp post-incident documentation.",
-        "Maintained living knowledge base notes to turn recurring incidents into faster first-contact resolutions.",
-      ],
-      outcome:
-        "Consistently upheld strict SLA commitments while minimizing production impact and building strong trust with enterprise stakeholders.",
-      stack: ["Incident Management", "Ticketing Systems", "Log Analysis", "System Monitoring", "ITIL Concepts"],
-    },
-    {
-      id: "change-governance-sop",
-      index: "03",
-      title: "Change Management Governance & Zero-Downtime Readiness",
-      category: "Release Governance",
-      domain: "Confidential MNC Infrastructure",
-      year: "Operational Excellence",
-      summary:
-        "Standardized release documentation, change approvals, and cross-team handoffs to convert ad-hoc production changes into predictable delivery.",
-      metrics: [
         { label: "Recognition", value: "Best Team Award" },
-        { label: "Documentation", value: "End-to-End SOPs" },
-        { label: "Alignment", value: "Dev · QA · Infra" },
       ],
       problem:
-        "Fast-moving patch cycles across distributed banking teams often suffer from tribal knowledge, inconsistent handoff notes, and delayed post-release audits.",
+        "Regulated core banking platforms demand strict change windows, airtight auditability, and zero margin for configuration drift across distributed modules.",
       approach: [
-        "Designed reusable project delivery templates covering impact assessment, execution sequencing, and back-out validation.",
-        "Facilitated pre-change readiness reviews aligning infrastructure leads, application owners, and testing stakeholders.",
-        "Created structured knowledge-transfer packs enabling new engineers to execute routine operations safely from week one.",
+        "Standardized environment parity checks and automated pre-release validation pipelines across UAT and production clusters.",
+        "Engineered deterministic cutover and rollback strategies to keep mission-critical financial services calm under pressure.",
+        "Collaborated across core engineering, QA, and infrastructure teams to eliminate bottlenecks during high-stakes launches.",
+        "Paired enterprise delivery discipline with AI-assisted runbooks and executive release intelligence.",
       ],
       outcome:
-        "Recognized with a Best Team Award for excellence in Operations and Deployment — elevating delivery consistency and reducing onboarding friction across the team.",
-      stack: ["Change Management", "SLA Governance", "Technical Documentation", "Git", "Stakeholder Comms"],
+        "Achieved consistently reliable multi-module rollouts and earned a Best Team Award for engineering excellence and high-trust delivery.",
+      stack: ["Finacle Core Banking", "Release Automation", "Linux / UNIX", "SQL & Log Analytics", "CI/CD Pipelines"],
     },
     {
-      id: "ai-assisted-it-ops",
-      index: "04",
-      title: "AI-Assisted IT Operations & Documentation Workflows",
-      category: "AI & Automation",
-      domain: "Modern Remote Operations",
-      year: "Next-Gen Practice",
+      id: "logistics-dispatch-engine",
+      index: "03",
+      title: "Intelligent Logistics Tracking & Exception Automation",
+      category: "Logistics",
+      domain: "Logistics & Supply Chain Platforms",
+      year: "Event-Driven",
       summary:
-        "Applied structured prompt engineering and AI-assisted workflows to accelerate SOP authoring, incident reporting, and root-cause summaries.",
+        "Built real-time shipment visibility workflows, event-driven webhook pipelines, and AI-powered exception routing for high-volume multi-carrier fulfillment.",
       metrics: [
-        { label: "Workflow", value: "AI-Augmented" },
-        { label: "Focus", value: "Speed + Clarity" },
-        { label: "Mode", value: "Remote-First" },
+        { label: "Pipeline", value: "Event-Driven" },
+        { label: "Alerts", value: "Real-Time" },
+        { label: "Triage", value: "AI-Assisted" },
       ],
       problem:
-        "Post-incident reports, shift handovers, and runbook updates consume hours of senior engineering time when drafted manually from raw logs and ticket threads.",
+        "Operations teams juggling thousands of daily shipments lose hours manually chasing carrier delays, missing webhook updates, and fragmented status spreadsheets.",
       approach: [
-        "Built repeatable prompt templates for converting anonymized incident timelines into crisp stakeholder-ready summaries.",
-        "Streamlined runbook formatting, troubleshooting checklists, and release documentation while keeping strict human-in-the-loop review.",
-        "Explored cloud fundamentals and modern remote-support tooling to pair traditional enterprise discipline with cloud-era agility.",
+        "Modeled unified shipment lifecycle states ingesting heterogeneous carrier webhooks into a normalized event pipeline.",
+        "Built automated SLA breach prediction and instant WhatsApp/Slack alert routing for delayed or stalled consignments.",
+        "Created an AI assistant layer to summarize route exceptions and draft instant customer-facing ETA updates.",
+        "Designed fast operator dashboards with clean filtering, timeline drill-downs, and one-click resolution actions.",
       ],
       outcome:
-        "Significantly cut documentation overhead while improving clarity, consistency, and executive readability across operational reports.",
-      stack: ["Prompt Engineering", "AI-Assisted Documentation", "Microsoft Copilot", "Cloud Fundamentals", "Remote Ops"],
+        "Unified multi-carrier tracking into a single operational command layer — cutting exception response time and improving on-time visibility.",
+      stack: ["Node.js", "REST & Webhooks", "PostgreSQL", "Queues & Cron", "WhatsApp Automation"],
+    },
+    {
+      id: "ecommerce-ai-commerce",
+      index: "04",
+      title: "Full-Stack E-Commerce Platform & AI Shopping Assistant",
+      category: "E-Commerce",
+      domain: "D2C Brands & Fast-Moving Startups",
+      year: "Startup Launch",
+      summary:
+        "Engineered high-converting Next.js storefronts, real-time inventory and checkout APIs, and conversational AI product discovery built for rapid startup iteration.",
+      metrics: [
+        { label: "Performance", value: "Sub-Second" },
+        { label: "Discovery", value: "AI Concierge" },
+        { label: "Stack", value: "Edge-Ready" },
+      ],
+      problem:
+        "Modern D2C startups need blazing-fast storefronts that convert on mobile while answering buyer questions instantly without scaling a large manual team.",
+      approach: [
+        "Built SEO-optimized Next.js App Router storefronts with dynamic product rendering, clean state management, and instant checkout UX.",
+        "Integrated payment gateways, real-time stock synchronization, order webhooks, and automated WhatsApp order confirmations.",
+        "Embedded a conversational AI shopping concierge grounded in live catalog data to guide discovery, sizing, and cart recovery.",
+        "Structured clean modular codebases enabling founders to ship new experiments and landing pages in hours, not weeks.",
+      ],
+      outcome:
+        "Delivered sleek, mobile-first commerce experiences combining sub-second frontend craft with autonomous conversion workflows.",
+      stack: ["Next.js", "React & TypeScript", "Tailwind CSS", "Stripe / Razorpay", "Conversational AI"],
     },
   ] as CaseStudy[],
 
   capabilities: [
     {
-      id: "core-banking",
+      id: "ai-agents",
       index: "01",
-      title: "Core Banking Platforms",
-      description: "Production stewardship for regulated, high-availability financial software.",
+      title: "AI Agents & LLM Engineering",
+      description:
+        "Production-grade agentic systems designed for accuracy, tool execution, and real business ROI.",
       items: [
-        "Finacle Core Banking Deployment",
-        "UAT & Production Upgrades",
-        "Patch Management & Cutovers",
-        "Multi-Module Rollout Support",
-        "Banking Application Operations",
+        "Multi-Agent Workflow Orchestration",
+        "Tool Calling, Function Routing & MCP",
+        "Hybrid RAG & Vector Search Pipelines",
+        "Structured Outputs, Evals & Guardrails",
+        "OpenAI, Anthropic, Gemini & AI SDK",
       ],
     },
     {
-      id: "production-support",
+      id: "fullstack-engineering",
       index: "02",
-      title: "Incident & Production Support",
-      description: "Calm, methodical L1/L2 troubleshooting built around strict SLAs.",
+      title: "Full-Stack Product Engineering",
+      description:
+        "Clean, scalable web platforms and APIs crafted with a sharp eye for speed and UX.",
       items: [
-        "L1 / L2 Technical Support",
-        "End-to-End Incident Lifecycle",
-        "Log Analysis & Health Monitoring",
-        "Escalation & Client Communication",
-        "ITIL-Aligned Practices",
+        "Next.js (App Router) & React 19",
+        "TypeScript, Node.js & Python APIs",
+        "PostgreSQL, Redis & Webhook Systems",
+        "High-Craft UI & Motion Engineering",
+        "WhatsApp, Payment & Third-Party APIs",
       ],
     },
     {
-      id: "delivery-governance",
+      id: "domain-execution",
       index: "03",
-      title: "Release & Project Delivery",
-      description: "Predictable rollouts with clear ownership, rollback safety, and SOPs.",
+      title: "Multi-Domain Architecture",
+      description:
+        "Battle-tested delivery across high-stakes regulated industries and fast-paced startups.",
       items: [
-        "Change & Release Management",
-        "Deployment Planning & Sequencing",
-        "Rollback Validation Procedures",
-        "Runbooks & Knowledge Transfer",
-        "Cross-Functional Coordination",
+        "Banking & FinTech Core Systems",
+        "Logistics & Real-Time Supply Chain",
+        "E-Commerce & Conversion Storefronts",
+        "Zero-to-One Startup MVP Launches",
+        "Workflow & Operations Automation",
       ],
     },
     {
-      id: "infrastructure-ai",
+      id: "cloud-reliability",
       index: "04",
-      title: "Systems, Remote & AI Ops",
-      description: "Reliable enterprise tooling enhanced with modern cloud and AI workflows.",
+      title: "Cloud, Scale & Release Rigor",
+      description:
+        "Modern deployment pipelines backed by 5+ years of enterprise reliability standards.",
       items: [
-        "UNIX / Linux (Basic Admin)",
-        "Windows & Remote Desktop Support",
-        "Ticketing Systems & Git",
-        "ChatGPT / Claude Prompt Workflows",
-        "Microsoft Copilot Reporting",
+        "Vercel, AWS & Docker Deployments",
+        "CI/CD & Zero-Downtime Rollouts",
+        "Observability, Tracing & Performance",
+        "Security-First API & Auth Design",
+        "Clean Docs & Founder-Ready Handoffs",
       ],
     },
   ] as CapabilityGroup[],
@@ -251,15 +238,15 @@ export const PORTFOLIO_CONFIG = {
   experience: [
     {
       period: "5+ Years Total",
-      role: "Senior Systems Engineer & IT Support Specialist",
-      organization: "Leading Tier-1 Global MNCs (Confidential)",
-      engagement: "Core Banking & Enterprise IT Infrastructure",
+      role: "Senior Software Engineer & AI Agent Developer",
+      organization: "Global MNCs & High-Growth Startups (Confidential)",
+      engagement: "Banking · Logistics · E-Commerce · AI Systems",
       highlights: [
-        "Over 5 years of combined enterprise experience supporting mission-critical banking infrastructure, application deployments, and production operations (company & client names intentionally kept confidential).",
-        "Managed end-to-end Finacle core banking deployments, patches, and upgrades across UAT and live production environments with rigorous rollback readiness.",
-        "Led L1/L2 incident resolution, ticketing lifecycle management, system health monitoring, and proactive log analysis under strict SLA commitments.",
-        "Partnered directly with client stakeholders, QA, development, and infrastructure teams to coordinate high-stakes releases and executive incident updates.",
-        "Authored deployment runbooks, delivery documentation, and support SOPs — earning a Best Team Award for excellence in Operations and Deployment.",
+        "5+ years of engineering experience delivering scalable software systems, automation platforms, and mission-critical rollouts across enterprise MNCs and startup environments (employer & client names kept confidential).",
+        "Architected autonomous AI agent workflows, tool-calling integrations, and RAG pipelines that eliminate manual operational bottlenecks across teams.",
+        "Built high-reliability systems spanning Banking core deployments, Logistics tracking & exception pipelines, and conversion-focused E-Commerce platforms.",
+        "Partnered directly with founders, product leaders, and cross-functional engineering squads to ship production-ready architectures under aggressive timelines.",
+        "Earned a Best Team Award for excellence in engineering execution, zero-defect deployments, and calm problem-solving at scale.",
       ],
     },
   ] as ExperienceItem[],
@@ -271,9 +258,9 @@ export const PORTFOLIO_CONFIG = {
 
   award: {
     title: "Best Team Award",
-    subtitle: "Excellence in Operations & Deployment",
+    subtitle: "Excellence in Engineering & Delivery",
     description:
-      "Recognized for outstanding project delivery performance, calm execution during critical banking deployments, and high-reliability production support.",
+      "Recognized for outstanding delivery performance, disciplined execution during critical enterprise releases, and high-trust cross-functional collaboration.",
   },
 
   certifications: [
@@ -283,9 +270,9 @@ export const PORTFOLIO_CONFIG = {
       status: "In Progress",
     },
     {
-      name: "ITIL v4 Foundation",
-      issuer: "Axelos",
-      status: "Planned",
+      name: "Agentic AI Systems & Production Evals",
+      issuer: "Applied Engineering Track",
+      status: "Active",
     },
     {
       name: "Microsoft Azure Fundamentals (AZ-900)",
@@ -295,26 +282,26 @@ export const PORTFOLIO_CONFIG = {
   ],
 
   mentorship: {
-    title: "Technical Workshops & Community Mentorship",
+    title: "Engineering Workshops & Community Mentorship",
     description:
-      "Facilitated coding workshops and technical seminars for students and community groups — breaking down complex engineering and IT operations concepts into clear, practical guidance.",
+      "Led coding workshops and technical seminars helping students and builders turn complex software architecture and AI concepts into working products.",
   },
 
   workingPrinciples: [
     {
       label: "01",
-      title: "Calm in Critical Windows",
-      text: "Production incidents demand structured triage, not guesswork. Clear communication and checklists turn pressure into predictable recovery.",
+      title: "Ship Systems, Not Demos",
+      text: "Anyone can wire a flashy prototype. Top-1% engineering builds observable, resilient, eval-backed systems that stay fast and reliable under real load.",
     },
     {
       label: "02",
-      title: "Document Everything Once",
-      text: "Good runbooks and SOPs outlast individuals. Every deployment and resolved incident should leave the team sharper than before.",
+      title: "Think in Business Leverage",
+      text: "Every API, agent, and UI flow should save hours, unlock revenue, or cut operational friction — across banking, logistics, e-commerce, and startups.",
     },
     {
       label: "03",
-      title: "Remote-First Accountability",
-      text: "Async clarity, proactive status updates, and reliable ownership across time zones — built for modern distributed engineering teams.",
+      title: "Zero-Friction Communication",
+      text: "Founder-level ownership, rapid iteration loops, and direct async updates — built for high-trust global teams and fast-moving launches.",
     },
   ],
 };

@@ -12,10 +12,10 @@ import { Reveal, SectionHeader } from "./MotionPrimitives";
 
 const CATEGORIES = [
   "All",
-  "Deployment",
-  "Production Support",
-  "Release Governance",
-  "AI & Automation",
+  "AI Agents",
+  "Banking",
+  "Logistics",
+  "E-Commerce",
 ] as const;
 
 type FilterCategory = (typeof CATEGORIES)[number];
@@ -50,9 +50,9 @@ export function SelectedWork() {
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeader
               eyebrow="Selected Work"
-              title="Enterprise impact,"
-              accent="case by case."
-              description="Anonymized summaries of core banking deployments, incident operations, and delivery practices across confidential MNC environments."
+              title="Systems built for"
+              accent="real leverage."
+              description="Architecture highlights across autonomous AI agents, regulated banking, event-driven logistics, and high-converting e-commerce startups."
             />
           </div>
         </Reveal>

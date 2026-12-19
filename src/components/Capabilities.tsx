@@ -1,10 +1,10 @@
 "use client";
 
-import { Layers, Shield, GitBranch, Cpu } from "lucide-react";
+import { Bot, Code2, Boxes, Cloud } from "lucide-react";
 import { PORTFOLIO_CONFIG } from "@/data/portfolio";
 import { Reveal, SectionHeader } from "./MotionPrimitives";
 
-const ICONS = [Layers, Shield, GitBranch, Cpu];
+const ICONS = [Bot, Code2, Boxes, Cloud];
 
 export function Capabilities() {
   return (
@@ -13,9 +13,9 @@ export function Capabilities() {
         <Reveal>
           <SectionHeader
             eyebrow="Capabilities"
-            title="Built for reliability,"
-            accent="not logo soup."
-            description="Technical strengths grouped around the real outcomes enterprise teams hire for — stable rollouts, calm incident response, and modern remote operations."
+            title="Full-stack craft,"
+            accent="AI-native thinking."
+            description="Built for founders, product teams, and enterprises that value clean architecture, autonomous workflows, and fast execution."
           />
         </Reveal>
 

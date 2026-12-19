@@ -96,7 +96,7 @@ export function Hero() {
             >
               <span className="inline-flex items-center gap-1.5">
                 <ShieldCheck className="h-3.5 w-3.5 text-accent/80" aria-hidden="true" />
-                <span>Confidential MNC Experience</span>
+                <span>Banking · Logistics · E-Commerce · AI</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Globe2 className="h-3.5 w-3.5 text-inkSubtle" aria-hidden="true" />
@@ -114,20 +114,30 @@ export function Hero() {
           >
             <div className="hairline-card relative mx-auto max-w-sm overflow-hidden rounded-3xl p-2 lg:max-w-none">
               {identity.profileImage ? (
-                <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[20px] bg-surface">
+                <div className="relative aspect-square w-full overflow-hidden rounded-[20px] bg-surface sm:aspect-[4/4.3]">
                   <Image
                     src={identity.profileImage}
                     alt={identity.profileImageAlt}
                     fill
                     priority
-                    sizes="(max-width: 1024px) 90vw, 340px"
-                    className="object-cover object-top grayscale transition-all duration-500 hover:grayscale-0 hover:scale-[1.02]"
+                    sizes="(max-width: 1024px) 90vw, 360px"
+                    className="object-cover object-top transition-transform duration-500 hover:scale-[1.03]"
                   />
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#08090A]/90 via-[#08090A]/40 to-transparent p-5">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">
-                      {identity.displayName}
-                    </p>
-                    <p className="mt-1 text-xs text-inkMuted">{identity.roleTitle}</p>
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#08090A]/92 via-[#08090A]/45 to-transparent p-5">
+                    <div className="flex items-end justify-between gap-2">
+                      <div>
+                        <p className="text-sm font-medium tracking-tight text-white">
+                          {identity.displayName}
+                        </p>
+                        <p className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-accent">
+                          Software & AI Agent Dev
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/35 bg-[#08090A]/75 px-2.5 py-1 font-mono text-[10px] text-accent backdrop-blur-sm">
+                        <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+                        5+ Yrs
+                      </span>
+                    </div>
                   </div>
                 </div>
               ) : (
