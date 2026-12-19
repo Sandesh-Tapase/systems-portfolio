@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://your-portfolio.vercel.app/sitemap.xml",
+    sitemap: "https://sandesh-tapase.vercel.app/sitemap.xml",
   };
 }
